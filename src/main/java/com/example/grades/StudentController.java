@@ -43,10 +43,4 @@ public class StudentController {
         logger.info("Health check called");
         return Map.of("status", "UP");
     }
-
-    @GetMapping("/students/check")
-    public boolean checkName(@RequestParam String name) {
-        String target = new String("Ahmed");
-        return name == target;
-    }
 }
